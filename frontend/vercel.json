@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/auth/:path*",
+      "destination": "https://shoplite-path-traversal-poc-production.up.railway.app/auth/:path*"
+    },
+    {
+      "source": "/account/:path*",
+      "destination": "https://shoplite-path-traversal-poc-production.up.railway.app/account/:path*"
+    },
+    {
+      "source": "/public/:path*",
+      "destination": "https://shoplite-path-traversal-poc-production.up.railway.app/public/:path*"
+    }
+  ]
+}
